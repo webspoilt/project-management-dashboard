@@ -1,0 +1,45 @@
+{
+  "name": "project-management-dashboard",
+  "version": "1.0.0",
+  "description": "A modern project management dashboard with real-time collaboration and analytics",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon server/index.js",
+    "client:dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "install:all": "npm install && cd client && npm install",
+    "setup": "npm run install:all"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "joi": "^17.9.2",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.2",
+    "nodemailer": "^6.9.4",
+    "express-rate-limit": "^6.7.1",
+    "express-validator": "^7.0.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "project-management",
+    "dashboard",
+    "saas",
+    "collaboration",
+    "analytics"
+  ],
+  "author": "MiniMax Agent",
+  "license": "MIT"
+}
